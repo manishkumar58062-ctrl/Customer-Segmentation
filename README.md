@@ -168,11 +168,11 @@ The application generates:
 
 ## 👨‍💻 Author
 
-**Mayank Kumar**
+**Manish Kumar**
 
 * Full Stack Web Developer
 * Machine Learning Enthusiast
-* Founder of Mayank PDF Hub
+
 
 ---
 
